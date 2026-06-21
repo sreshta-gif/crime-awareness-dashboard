@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "type": "Theft",
+    "area": "Maheshwaram",
+    "date": "2026-06-01",
+    "status": "Solved",
+     "lat":17.114,
+    "lng":78.549
+  },
+  {
+    "id": 2,
+    "type": "Cyber Crime",
+    "area": "Adibatla",
+    "date": "2026-06-02",
+    "status": "Pending",
+     "lat":18.114,
+    "lng":79.549
+  },
+  {
+    "id": 3,
+    "type": "Assault",
+    "area": "Kandukur",
+    "date": "2026-06-03",
+    "status": "Solved",
+     "lat":9.714,
+    "lng":67.549
+  },
+  {
+    "id": 4,
+    "type": "Theft",
+    "area": "Shamshabad",
+    "date": "2026-06-04",
+    "status": "Pending",
+     "lat":15.114,
+    "lng":69.549
+  },
+  {
+    "id": 5,
+    "type": "Vehicle Theft",
+    "area": "Maheshwaram",
+    "date": "2026-06-05",
+    "status": "Solved",
+     "lat":19.114,
+    "lng":80.549
+  }
+ 
+]

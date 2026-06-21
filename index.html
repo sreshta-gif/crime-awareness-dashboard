@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crime Awareness Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Crime Awareness Dashboard</h1>
+        <p>Real-time Crime Analytics and Safety Monitoring</p>
+    </div>
+
+    <div class="dashboard">
+
+        <div class="card total-card">
+            <h3>Total Crimes</h3>
+            <p id="totalCrimes">0</p>
+        </div>
+
+        <div class="card theft-card">
+            <h3>Theft Cases</h3>
+            <p id="theftCount">0</p>
+        </div>
+
+        <div class="card cyber-card">
+            <h3>Cyber Crime</h3>
+            <p id="cyberCount">0</p>
+        </div>
+
+        <div class="card assault-card">
+            <h3>Assault Cases</h3>
+            <p id="assaultCount">0</p>
+        </div>
+
+    </div>
+
+    <div class="charts">
+
+        <div class="chart-container">
+            <h2>Crime Category Distribution</h2>
+            <canvas id="crimeChart"></canvas>
+        </div>
+
+        <div class="chart-container">
+            <h2>Area-wise Crime Analysis</h2>
+            <canvas id="areaChart"></canvas>
+        </div>
+
+    </div>
+
+    <div class="chart-container">
+        <h2>Crime Locations Map</h2>
+        <div id="map"></div>
+    </div>
+
+    <div class="chart-container">
+
+        <h2>Area Safety Score</h2>
+
+        <table id="safetyTable">
+            <thead>
+                <tr>
+                    <th>Area</th>
+                    <th>Total Crimes</th>
+                    <th>Safety Score</th>
+                </tr>
+            </thead>
+
+            <tbody></tbody>
+        </table>
+
+    </div>
+
+    <div class="chart-container">
+        <button id="downloadReport">
+            Download Crime Report
+        </button>
+    </div>
+
+    <div class="chart-container">
+
+        <h2>Search Crime Records</h2>
+
+        <input
+            type="text"
+            id="areaSearch"
+            placeholder="Search by Area..."
+        >
+
+    </div>
+
+    <div class="chart-container">
+
+        <h2>Recent Crime Records</h2>
+
+        <table id="crimeTable">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Crime Type</th>
+                    <th>Area</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody></tbody>
+
+        </table>
+
+    </div>
+
+    <footer>
+        Crime Awareness Dashboard © 2026
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
